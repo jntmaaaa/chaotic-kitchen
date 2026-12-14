@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f788be80757a83148933d9c7e19db22a, type: 3}
+  m_Name: MeatUncooked-cooked
+  m_EditorClassIdentifier: 
+  input: {fileID: 11400000, guid: 59d84723ab23e1549bf6cee485a77d8f, type: 2}
+  output: {fileID: 11400000, guid: 1f8373feb651d4f4093e5a7295fec3cd, type: 2}
+  fryingTimerMax: 5
